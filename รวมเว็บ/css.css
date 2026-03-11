@@ -1,0 +1,47 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#FF5A5A;
+    text-align:center;
+}
+
+/* โลโก้ */
+#logo{
+    width:150px;
+    display:block;
+    margin:20px auto;
+}
+
+/* กล่องเมนู */
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin:20px 0;
+}
+
+/* ปุ่มเมนู */
+.menu a{
+    padding:10px 15px;
+    text-decoration:none;
+    color:black;
+    border:2px solid black;
+    border-radius:8px;
+    background:#FFD45A;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+/* ตอนเอาเมาส์ชี้ */
+.menu a:hover{
+    background:#FF8B5A;
+    color:white;
+}
+
+/* iframe */
+#Subtopic{
+    width:90%;
+    height:440px;
+    border:2px solid #ccc;
+    border-radius:10px;
+    margin-top:20px;
+}
